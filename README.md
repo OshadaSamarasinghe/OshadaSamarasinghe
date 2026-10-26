@@ -24,7 +24,7 @@ Here are some ideas to get you started:
  <li>⚡Fun fact: I love to watch movies</li>
  <li>📔 I like to read books in my free time</li>
 </ul><br>
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=oshadasamarasinghe" alt="oshadasamarasinghe" /></a> </p>
+<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=oshadasamarasinghe" alt="oshadasamarasinghe" /></a> </p> -->
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
