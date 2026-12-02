@@ -1,46 +1,125 @@
-<!-- ### Hi there 👋 -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:6a11cb,100:2575fc&text=Oshada%20Samarasinghe&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=18&descAlignY=60" alt="Oshada Samarasinghe banner" />
+
+<a href="https://github.com/OshadaSamarasinghe">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=7B5CFF&center=true&vCenter=true&width=520&lines=Full+Stack+Developer;Building+Modern+Web+Applications;Always+learning+something+new" alt="Typing intro" />
+</a>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/oshadasamarasinghe/"><img src="https://img.shields.io/badge/-Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="Connect on LinkedIn" /></a>
+
+</div>
+
+---
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" alt="👋" width="32" height="32" /> About me
+
+I'm a **Full-Stack Developer** with a **BSc (Hons) in Software Engineering from the University of Plymouth, UK**. I enjoy designing and developing modern web applications, building intuitive user interfaces, and creating reliable backend solutions.
+
+I work with technologies such as **Next.js, React, TypeScript, JavaScript, Node.js, C#, and .NET**, along with relational databases including **MySQL and PostgreSQL**.
+
+I'm passionate about problem-solving, writing clean and maintainable code, and continuously learning new technologies. I enjoy turning ideas into practical software solutions and collaborating with others to build meaningful products.
+
+<table>
+  <tr>
+    <td>🎓 <b>Education</b></td>
+    <td>BSc (Hons) Software Engineering, University of Plymouth (UK)</td>
+  </tr>
+  <tr>
+    <td>🏫 <b>School</b></td>
+    <td>Kingswood College, Kandy</td>
+  </tr>
+  <tr>
+    <td>💼 <b>Role</b></td>
+    <td>Full Stack Developer</td>
+  </tr>
+  <tr>
+    <td>🛠️ <b>Focus</b></td>
+    <td>Modern web applications, intuitive UIs and reliable backends</td>
+  </tr>
+  <tr>
+    <td>🎬 <b>Off the clock</b></td>
+    <td>Watching movies and playing video games 🎮</td>
+  </tr>
+  <tr>
+    <td>📚 <b>Also</b></td>
+    <td>Reading books in my free time</td>
+  </tr>
+</table>
 
 <!--
-**OshadaSamarasinghe/OshadaSamarasinghe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: 
+Optional, uncomment and fill in:
+- 🔭 Currently working on: ...
+- 🌱 Currently learning: ...
+- 🤝 Open to collaborate on: ...
+- 💬 Ask me about: ...
 -->
-<h1 align="center">Hi there<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">,
- I'm Oshada Samarasinghe</h1>
 
-<!-- <h2>Abouth me</h2> -->
-<ul type="none">
- <li>🔭 I’m a Software Engineering Graduate at Plymouth University UK</li>
- <li>📖 I studied at Kingswood College Kandy</li>
- <li>⚡Fun fact: I love to watch movies</li>
- <li>📔 I like to read books in my free time</li>
-</ul><br>
-<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=oshadasamarasinghe" alt="oshadasamarasinghe" /></a> </p> -->
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-&nbsp&nbsp<a href="https://twitter.com/ovsamarasinghe" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ovsamarasinghe" height="30" width="40" /></a>&nbsp&nbsp
-<a href="https://www.linkedin.com/in/oshadasamarasinghe/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="oshada samarasinghe" height="30" width="40" /></a>&nbsp&nbsp
-<!-- <a href="https://instagram.com/oshada_s" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="oshada_s" height="30" width="40" /></a>&nbsp&nbsp -->
-  <a href="https://stackoverflow.com/users/21286957" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="21286957" height="30" width="40" /></a>&nbsp&nbsp
-<a href="https://medium.com/@oshadasa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@oshadasa" height="30" width="40" /></a>
-</p>
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9f0/512.gif" alt="🧰" width="32" height="32" /> Tech stack
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/>&nbsp&nbsp </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> &nbsp&nbsp<a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> &nbsp&nbsp<a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> &nbsp&nbsp<a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> &nbsp&nbsp<a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a>&nbsp&nbsp <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> &nbsp&nbsp<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> &nbsp&nbsp<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> &nbsp&nbsp<a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a>  &nbsp&nbsp </p>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=oshadasamarasinghe&show_icons=true&locale=en&layout=compact" alt="oshadasamarasinghe" /></p>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=oshadasamarasinghe&show_icons=true&locale=en" alt="oshadasamarasinghe" /></p>
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=c,cs,java,dart,py,js,ts,php,matlab" alt="Languages" /></td>
+  </tr>
+  <tr>
+    <td><b>Web and backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,react,nextjs,angular,nodejs,express,dotnet" alt="Web and backend" /></td>
+  </tr>
+  <tr>
+    <td><b>Mobile, game, hardware</b></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter,androidstudio,unreal,blender,arduino" alt="Mobile, game and hardware" /></td>
+  </tr>
+  <tr>
+    <td><b>Databases and cloud</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase" alt="Databases and cloud" />
+      <br/>
+      <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
+      <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tools and design</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,postman,figma,ai" alt="Tools and design" /></td>
+  </tr>
+</table>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=oshadasamarasinghe&" alt="oshadasamarasinghe" />
-</p>
+---
 
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="🚀" width="32" height="32" /> Featured projects
 
+Live websites I've designed and developed:
+
+| Project | What it is |
+| --- | --- |
+| 🌐 [**Deseo Model Management**](https://www.deseomodelmanagement.com/) | Website for a Sri Lankan modeling agency, with booking, services, a model gallery and contact options, built to be responsive and SEO-friendly. |
+| 🎓 [**Faculty of Management, University of Peradeniya**](https://mgt.pdn.ac.lk/) | Official faculty website covering academic programmes, departments, research, staff directories, news and events, student resources and vacancies. |
+| 📜 [**E-Certificate Management System**](http://cmsceit.pdn.ac.lk/) | E-certificate management system for the Information Technology Center, University of Peradeniya. |
+
+---
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" alt="📊" width="32" height="32" /> GitHub stats
+
+<div align="center">
+
+<!-- <img src="https://img.shields.io/github/followers/OshadaSamarasinghe?style=for-the-badge&logo=github&label=Followers&color=6a11cb" alt="GitHub followers" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FOshadaSamarasinghe&query=%24.public_repos&style=for-the-badge&logo=github&label=Public%20Repos&color=2575fc" alt="Public repos" /> -->
+
+<img src="https://streak-stats.demolab.com/?user=oshadasamarasinghe&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+Thanks for stopping by! ⭐ Have a look around my repositories, and feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/oshadasamarasinghe/).
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:6a11cb,100:2575fc&section=footer" alt="Footer" />
+
+</div>
