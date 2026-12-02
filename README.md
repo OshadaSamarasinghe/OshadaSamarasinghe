@@ -59,8 +59,7 @@ Optional, uncomment and fill in:
 
 ---
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9f0/512.gif" alt="🧰" width="32" height="32" /> Tech stack
-
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" alt="💻" width="32" height="32" /> Tech stack
 <table>
   <tr>
     <td><b>Languages</b></td>
